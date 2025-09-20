@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>page 1</title>
+    <link rel="stylesheet" href="CSS_1.css">
+    <style>
+        .button-purple {
+            background: linear-gradient(45deg, #b919c5, #9013fe);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            padding: 12px 24px;
+            font-size: 18px;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .container {
+            display: flex;
+            /* active flexbox */
+            flex-direction: row;
+            /* row | row-reverse | column | column-reverse */
+            flex-wrap: nowrap;
+            /* nowrap | wrap | wrap-reverse */
+            justify-content: flex-start;
+            /* alignement sur l'axe principal */
+            align-items: stretch;
+            /* alignement sur l'axe perpendiculaire */
+            align-content: stretch;
+            /* alignement des lignes (multi-line) */
+            gap: 16px;
+            /* espace entre items (row-gap & column-gap) */
+        }
+
+        .button-red {
+            background: linear-gradient(45deg, #efac48, #f31111);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            padding: 12px 24px;
+            font-size: 18px;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .button-green {
+            background: linear-gradient(45deg, #04cc54, #13fe46);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            padding: 12px 24px;
+            font-size: 18px;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .button-yellow {
+            background: linear-gradient(45deg, #b5f14c, #c3e007);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            padding: 12px 24px;
+            font-size: 18px;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .button-blue {
+            background: linear-gradient(45deg, #0f70e0, #15c2cb);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            padding: 12px 24px;
+            font-size: 18px;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .button-black {
+            background: linear-gradient(45deg, #edeff2, #737075);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            padding: 12px 24px;
+            font-size: 18px;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .button-white {
+            background: linear-gradient(45deg, #000000, #5a585b);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            padding: 12px 24px;
+            font-size: 18px;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .no-border {
+            border-radius: 0px;
+        }
+
+        button {
+            padding: 10px 20px;
+        }
+
+        .top-buttons {
+            display: flex;
+            justify-content: space-between;
+            /* un à gauche, un à droite */
+            align-items: center;
+            padding: 20px;
+            background-color: #737075
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .card {
+            background: rgb(255, 255, 255);
+            border-radius: 50%;
+            /* rend le bloc rond */
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            width: 200px;
+            height: 200px;
+            /* même hauteur que largeur */
+            text-align: center;
+            display: flex;
+            /* pour centrer le contenu à l’intérieur */
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            /* remplit tout le cercle sans déformer */
+            border-radius: 50%;
+            /* arrondit aussi l’image */
+            display: block;
+            /* enlève les petits espaces blancs */
+        }
+
+        .presentation {
+            padding: 40px;
+            text-align: center;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 40px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 1rem;
+            margin-bottom: 30px;
+        }
+
+        button:hover {
+            background: #8b8d8f;
+        }
+
+        .produits h3 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .rond {
+            width: 200px;
+            /* largeur fixe */
+            height: 200px;
+            /* hauteur identique pour former un carré */
+            object-fit: cover;
+            /* remplit bien le cadre sans déformer */
+            border-radius: 50%;
+            /* rend l'image parfaitement ronde */
+        }
+    </style>
+</head>
+
+<body>
+    <div class="top-buttons">
+        <button class="button-white" onclick="window.location.href='Page_erreur.html'">Previous</button>
+        <h1>BIENVENUE SUR MON SITE WEB !!!</h1>
+        <button class="button-black" onclick="window.location.href='Page2.html'">Next</button>
+    </div>
+    <section class="presentation">
+        <h2>Le site de Alix</h2>
+        <p>Ce site est un entrainement pour mon devoir de SNT, pour cela, je me suis renseigné avec chat GPT et j'ai
+            affiné mes connaissances en HTML et CSS. Et voila le résultat !</p>
+    </section>
+    <div class="produits">
+        <div class="cards">
+            <div>
+                <div class="card">
+                    <img src="https://img-3.journaldesfemmes.fr/AvY4ZZ5qd_vpshObbY4iT-3sypo=/1500x/smart/c61a64bb3a5345189b0ac9f195c9b7f4/ccmcms-jdf/16168025.jpg"
+                        alt="Produit">
+                </div>
+                <h4>Nos citrons verts</h4>
+                <button class="button-blue">Ajouter au panier</button>
+            </div>
+            <div>
+                <div class="card">
+                    <img src="https://www.radiofrance.fr/pikapi/images/0e6844a2-1530-4099-985a-3ea9c119b838/1200x680"
+                        alt="Produit">
+                </div>
+                <h4>Nos oranges</h4>
+                <button class="button-blue">Ajouter au panier</button>
+            </div>
+            <div>
+                <div class="card">
+                    <img src="https://www.promixgardening.com/sites/promix/files/promix-best-tomato-varities-to-grow-02.jpg"
+                        alt="Produit">
+                </div>
+                <h4>Nos tomates</h4>
+                <button class="button-blue">Ajouter au panier</button>
+            </div>
+            <div>
+                <div class="card">
+                    <img src="https://assets.gammvert.fr/image/fetch/w_auto,q_auto,f_auto,c_pad/https://images.ctfassets.net/b85ozb2q358o/13d153e83610f4f34942c2f08082537367ebca42f40d6bc5266aa8ea0082008f/2349d2ace1f598dacbcd7e76c6662208/image.png"
+                        alt="Produit">
+                </div>
+                <h4>Nos courgettes</h4>
+                <button class="button-blue">Ajouter au panier</button>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1603034227980-d6f3e9d86921?auto=format&fit=crop&w=600&q=80"
+                    alt="Produit">
+                <h4>Produit numéro 5</h4>
+                <p>Description du produit</p>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1603034227980-d6f3e9d86921?auto=format&fit=crop&w=600&q=80"
+                    alt="Produit">
+                <h4>Produit numéro 6</h4>
+                <p>Description du produit</p>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1603034227980-d6f3e9d86921?auto=format&fit=crop&w=600&q=80"
+                    alt="Produit">
+                <h4>Produit numéro 7</h4>
+                <p>Description du produit</p>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1603034227980-d6f3e9d86921?auto=format&fit=crop&w=600&q=80"
+                    alt="Produit">
+                <h4>Produit numéro 8</h4>
+                <p>Description du produit</p>
+            </div>
+        </div>
+    </div>
+    <p> </p>
+    <footer>
+        <p>Mon site web<br>
+            Tél : 07 68 16 02 48 - alix.palmas@icloud.com</p>
+        <p>&copy; La ferme machin - tout droits réservés </p>
+    </footer>
+</body>
+
+</html>
